@@ -54,12 +54,69 @@ What are the learning objectives (skills and knowledge) that DevNet considers pa
 
 This is the list of labs currently available that cover the learning objectives listed above:
 
-| Lab Id   |  Lab Name  |  Repo  |  Contained In Modules  |
-| -------- | ---------- | ------ | ---------------------- |
-| This table needs to be filled in. | |  |  |
+# LM-1201
+Introduction to Git
+Repo: https://github.com/CiscoDevNet/devnet-express-cloud-collab (private)
 
+Python Primer Level 1
+Repo: https://github.com/CiscoDevNet/devnet-express (private)
 
+Python Primer Level 2
+Repo: https://github.com/CiscoDevNet/devnet-express (private)
 
+Parsing JSON with Python
+https://github.com/CiscoDevNet/devnet-express (private)
+
+# LM-4002
+Pre-Event Preparation for Windows Users Running Exercises on dCloud
+Repo: https://github.com/CiscoDevNet/devnet-express (private)
+
+Pre-Event Preparation for Windows Users Running Exercises on Local Hosts
+Repo: https://github.com/CiscoDevNet/devnet-express (private)
+
+Pre-Event Preparation for Mac Users Running Exercises on dCloud
+Repo: https://github.com/CiscoDevNet/devnet-express (private)
+
+Pre-Event Preparation for Mac Users Running Exercises on Local Hosts
+Repo: https://github.com/CiscoDevNet/devnet-express (private)
+
+Pre-Event Preparation for Linux Users Running Exercises on dCloud
+Repo: https://github.com/CiscoDevNet/devnet-express (private)
+
+Pre-Event Preparation for Linux Users Running Exercises on Local Hosts
+Repo: https://github.com/CiscoDevNet/devnet-express (private)
+
+# LM-1221
+Introduction to Git
+Repo: https://github.com/CiscoDevNet/devnet-express-cloud-collab (private)
+
+Python Primer Level 1
+Repo: https://github.com/CiscoDevNet/api-coding-basics (private)
+
+Python Primer Level 2
+Repo: https://github.com/CiscoDevNet/api-coding-basics (private)
+
+Using Python to Parse JSON
+Repo: https://github.com/CiscoDevNet/api-coding-basics (private)
+
+Introduction to XML
+Repo: https://github.com/CiscoDevNet/api-coding-basics (private)
+
+# LM-4402
+Overview of REST APIs
+Repo: https://github.com/CiscoDevNet/devnet-express (private)
+
+Spark's REST API and Postman
+Repo: https://github.com/CiscoDevNet/devnet-express (private)
+
+Using Python to Interface with REST APIs
+Repo: https://github.com/CiscoDevNet/devnet-express (private)
+
+Coding and Parsing with Python
+Repo: https://github.com/CiscoDevNet/devnet-express (private)
+
+Mission: Complete the Spark Script with Python
+Repo: https://github.com/CiscoDevNet/devnet-express (private)
 
 ## Guiding Principles
 
