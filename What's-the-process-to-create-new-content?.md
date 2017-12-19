@@ -1,7 +1,9 @@
 
 DRAFT - this page is in the process of being written.
 
-  1) Propose  -->  2) Draft  -->  
+   1) Propose  -->  
+
+   2) Draft  -->  
 
    3) Publish on STAGE -->  4) Review & Approve  -->  5) Publish on PROD
 
