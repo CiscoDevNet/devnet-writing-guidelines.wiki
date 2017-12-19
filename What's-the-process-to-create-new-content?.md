@@ -11,14 +11,7 @@ The DevNet team does not have a central authority to approve content. Approval c
 
 ## For existing lab content (that already appears on the [LL site](https://learninglabs.cisco.com/))
 
-STEP 1. Find the repo
-  1. ??
-  2. ??
-
-STEP 2.
-  1. Fork the repo
-  2. Make changes in your fork
-  3. Create a pull request (PR)
+See [How To Edit An Existing Lab](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/How-To-Edit-An-Existing-Lab)
 
 ## For a new lab YOU are creating
 
