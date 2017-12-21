@@ -15,6 +15,12 @@ To publish a lab, the repo must be in the CiscoDevNet namespace on GitHub. Often
    1. In the Actions menu, click the edit icon (blue pencil).
    1. Click or clear Active depending on whether you want the Lab to publish a release and be available for selection in Modules and Tracks.
    1. On the Labs tab, you can only set active to true or false and whitelist a lab on this page. If you click Whitelist, fill in the DevNet user names that you want to access the lab.
+   1. On the Gits tab, search for the GitHub repo you want to publish.
+   1. In the Actions column on the Gits tab, click the blue forward arrow icon.
+   1. In the Actions column on the Gits > Releases tab, click the blue triangle icon that corresponds to the release tag you want to release.
+   1. Check the repo name and Release Tag value, and then click the Yes button to start publishing.
+   1. Check the number of labs ready to publish and then click Next Step.
+   1. Select or clear the checkboxes next to the labs you want to publish.
 
 ## Production versus Staging server
 
