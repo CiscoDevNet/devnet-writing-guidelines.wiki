@@ -1,10 +1,10 @@
 The **DevNet Programming Task Force (DPTF)** is responsible for defining a core set of labs that represent DevNet's primer material and content covering programming fundamentals.
 
 **TOC (on this page)<br>**
-  >  [Useful links](#useful-links)<br>
-  [Members](#members)<br>
-  [List of learning objectives](#list-of-learning-objectives)<br>
-  [List of labs that cover programming fundamentals](#list-of-labs-that-cover-programming-fundamentals)<br>
+  >  [Members](#members)<br>
+  [Useful Links](#useful-links)<br>
+  [List of Learning Objectives](#list-of-learning-objectives)<br>
+  [List of Labs that Cover Programming Fundamentals](#list-of-labs-that-cover-programming-fundamentals)<br>
   [Guiding Principles](#guiding-principles)
 
 ***
@@ -18,39 +18,50 @@ The **DevNet Programming Task Force (DPTF)** is responsible for defining a core 
   - Stève Sfartz
   - David Staudt
   - Paul Zimmerman
+  - Chris Lunsford
 
-## Useful links
+## Useful Links
 
   - Slides from Hank:<br>
     https://cisco.app.box.com/folder/34827797838<br>
     Hank wrote: "As part of the Network Programmability Video course, I created a 'Programming Fundamentals' module that provides the foundation in Python, APIs and Data Formats needed for the reset of the technical modules. ... I offer it up as a recently updated and curated starting point that we could build from, or completely deviate from."
+
+  - Consolidated SE Feedback<br>
+    https://cisco.box.com/s/wl0qzc0vkp0rqdtxzcm9fci7nupbj1ra
+
+  - Slides from Chris:<br>
+    https://cisco.box.com/s/g7z8pgm3djrirz724xir7jucpv4r3jcj
 
 
 ## List of learning objectives
 
 What are the learning objectives (skills and knowledge) that DevNet considers part of core programming fundamentals?
 
-| Learning Objective (language-independent) | Non-technology specific Description  | Examples or commands that should be included |
+| Learning Objective (language-independent) | Non-Technology Specific Description  | Examples / Commands that should be included |
 | ------------------ | --------------------- | ---- |
-| Github             | Understand basics about repos | clone<br>pull<br>push |
+| Git & GitHub       | Understand basics about Git, GitHub, and repos. | What is Git?  What is GitHub? |
+|                    | DevNet / DevNet Express Git Workflow | clone<br>branch<br>commit<br>reset
 | REST API calls     | Concepts on how APIs work|   |
 |                    | Resources and Endpoints |   |
-|                    | HTTP Operations  | GET/POST/PUT/DELETE  ???Spark API??? |
-|                    | Authorization |   |
-| Language-specific | Python fundamentals |   |
-|                   | Powershell fundamentals |   |
-|                   | Javascript fundamentals |   |
-| Importing libraries | `Requests`  |   |
-| Variables|   |   |
-| Data types | Understand data types |  int<br>boolean  |
-| Operators  |   |   |
-| Control structures  |  - for<br>  -while   |   |
-| Data Structures  |   - arrays/lists<br>  - hashes/dicts |   {device, hostname, port}  |
-| Input/Output  |   |   |
-| Data Formats  |* JSON<br>* XML<br>* YAML   |   |
-| Parsing  |* JSON |   |
+|                    | Structure of an HTTP Request & Response |   |
+|                    | HTTP Operations  | GET<br>POST<br>PUT<br>DELETE |
+|                    | Authentication / Authorization |   |
+| Language-Specific  | Python fundamentals |   |
+|                    | Powershell fundamentals |   |
+|                    | Javascript fundamentals |   |
+| Basic Data Types   | Understand basic (non-collection) data types |  boolean<br>int<br>string  |
+| Operators          | Operators for working with basic data types |   |
+| Variables          | Creation, use and scope |   |
+| Input/Output       |   |   |
+| Control Structures | Flow control syntax (conditionals and etc.) | if<br>switch |
+| Collection Data Types | arrays/lists<br>hashes/dicts | Examples: devices, hostnames, ports |
+| Loops              | Iterative and conditional loops | for<br>while |
+| Functions          | Basic Syntax: passsing in parameters, returning data<br>Calling a Function |   |
+| Working with Objects | Accessing attributes and methods (dot-syntax) |   |
+| Importing Libraries |   | `Requests` |
+| Data Formats       | Basic structure and syntax<br>Language-specific parsing | JSON<br>XML<br>YAML |
 
-## List of labs that cover programming fundamentals
+## List of Labs that Cover Programming Fundamentals
 
 This is the list of labs currently available that cover the learning objectives listed above:
 
