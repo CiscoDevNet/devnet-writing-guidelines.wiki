@@ -13,7 +13,9 @@ The **DevNet Programming Task Force (DPTF)** is responsible for defining a core 
   - Marcos Campos
   - Matt Denapoli
   - Anne Gentle
+  - Armen Martirosyan
   - John McDonough
+  - James Neiman
   - Hank Preston
   - Stève Sfartz
   - David Staudt
