@@ -1,7 +1,19 @@
-# To edit an existing lab:
+# To edit an existing lab
 
+These are the high-level steps:
+1. Locate the GitHub source repository for the Learning Lab.
+1. Fork a copy of the repository.
+1. Clone your forked copy to your local machine.
+1. Make your commits to your forked copy.
+1. Submit a Pull Request (PR) to discuss your proposed changes. 
+1. Assign a reviewer to the PR in the GitHub UI.
+1. Address any reviewer comments and amend your accordingly. 
+1. If no one reviews for 2 days, send an email to a Learning Lab admin with a link to the PR.
+1. Self-merge a PR once it has been reviewed and approved.
+
+These are the detailed steps:
 1. Locate the GitHub repo containing the source content for the lab. If you need to determine where the existing source is, contact an admin for Learning Labs. For example, to edit the public learning lab howto at https://learninglabs.cisco.com/lab/learning-labs-howto/step/1, go to the public GitHub repo for that particular Learning Lab at  https://github.com/CiscoDevNet/devnet-writing-guidelines.
-1. Write an Issue in the GitHub repo explaining what the bug is that you intend to fix. Write a comment that you plan to fix it.
+1. Write an Issue in the GitHub repo explaining what the bug is that you intend to fix. Write a comment that you plan to fix it. For example, https://github.com/CiscoDevNet/coding-series-learning-labs/issues/15 describes the change needed with a highlighted screenshot to illustrate the change.
 1. Fork the GitHub source of the existing lab in the CiscoDevNet organization to your namespace. For the example above, go to https://github.com/CiscoDevNet/devnet-writing-guidelines and click Fork.
 1. Clone the fork to create a remote named “origin” with your fork by going to the fork. For example, with “annegentle” as the GitHub fork location, and SSH Keys already set up for my GitHub account, use this command locally:
   ```
@@ -30,5 +42,8 @@
   $ git commit –a –m “Addresses review comments”
   $ git push origin ag-branch-with-edits
   ```
-  Once the PR is merged by the reviewers, the reviewers create a release and then publish the release. The team can publish a release to staging as needed for output review.
+1. Self-merge the PR once it has been approved by reviewers.
+
+
+Once the PR is merged by the reviewers, the reviewers create a release and then publish the release. The team can publish a release to staging as needed for output review.
 
