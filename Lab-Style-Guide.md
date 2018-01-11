@@ -1,5 +1,14 @@
 
+Overall, the Learning Labs should follow the [Cisco Style Guide](http://www-author.cisco.com/c/en/us/td/docs/general/style/guide/Latest/stylegd.html) for writing style. 
 
+Generally this guidance means you should:
+
+* Write in active voice.
+* Use serial commas, matching The Chicago Manual of Style with Cisco amendments from the Cisco Style Guide.
+* For list items, write and punctuate all items consistently in parallel. If any item in the list requires a period, add periods to all the items.
+* Avoid nesting more than two list levels.
+* Use gender-neutral writing.
+* Use American English.
 
 ### Headings
 
