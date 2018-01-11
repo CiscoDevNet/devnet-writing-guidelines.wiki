@@ -5,7 +5,7 @@ These are the high-level steps:
 1. Fork a copy of the repository.
 1. Clone your forked copy to your local machine.
 1. Make your commits to your forked copy.
-1. Submit a Pull Request (PR) to discuss your proposed changes. 
+1. Submit a Pull Request (PR) to discuss your proposed changes. Note that your changes are reviewed using the [Cisco Style Guide](http://www-author.cisco.com/c/en/us/td/docs/general/style/guide/Latest/stylegd.html) for consistency.
 1. Assign a reviewer to the PR in the GitHub UI.
 1. Address any reviewer comments and amend your accordingly. 
 1. If no one reviews for 2 days, send an email to a Learning Lab admin with a link to the PR.
