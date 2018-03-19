@@ -62,3 +62,4 @@ Try to start each step's description with a gerund, that is a verb ending with -
 >         2. Type the command:
 >         ...
 
+The code types you can declare with triple backticks are documented in: http://highlightjs.readthedocs.io/en/latest/css-classes-reference.html
