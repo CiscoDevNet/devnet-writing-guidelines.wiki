@@ -2,9 +2,8 @@
 
 These are the high-level steps:
 1. Locate the GitHub source repository for the Learning Lab.
-1. Fork a copy of the repository.
-1. Clone your forked copy to your local machine.
-1. Make your commits to your forked copy.
+1. Clone the repository locally.
+1. Create a new branch to work on your changes locally.
 1. Submit a Pull Request (PR) to discuss your proposed changes. Note that your changes are reviewed using the [Cisco Style Guide](http://www-author.cisco.com/c/en/us/td/docs/general/style/guide/Latest/stylegd.html) for consistency.
 1. Assign a reviewer to the PR in the GitHub UI.
 1. Address any reviewer comments and amend your accordingly. 
