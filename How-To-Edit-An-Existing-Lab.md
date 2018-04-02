@@ -13,15 +13,8 @@ These are the high-level steps:
 These are the detailed steps:
 1. Locate the GitHub repo containing the source content for the lab. If you need to determine where the existing source is, contact an admin for Learning Labs. For example, to edit the public learning lab howto at https://learninglabs.cisco.com/lab/learning-labs-howto/step/1, go to the public GitHub repo for that particular Learning Lab at  https://github.com/CiscoDevNet/devnet-writing-guidelines.
 1. Write an Issue in the GitHub repo explaining what the bug is that you intend to fix. Write a comment that you plan to fix it. For example, https://github.com/CiscoDevNet/coding-series-learning-labs/issues/15 describes the change needed with a highlighted screenshot to illustrate the change.
-1. Fork the GitHub source of the existing lab in the CiscoDevNet organization to your namespace. For the example above, go to https://github.com/CiscoDevNet/devnet-writing-guidelines and click Fork.
-1. Clone the fork to create a remote named “origin” with your fork by going to the fork. For example, with “annegentle” as the GitHub fork location, and SSH Keys already set up for my GitHub account, use this command locally:
-    ```
-    $ git clone git@github.com:annegentle/devnet-writing-guidelines.git
-    ```
-1. Create a remote named “upstream” locally:
-    ```
-    $ git remote add upstream git@github.com:CiscoDevNet/devnet-writing-guidelines.git
-    ```
+1. Clone the repository.
+1. Change directories in to the clone location.
 1. Check out a new branch based on the master branch:
     ```
     $ git checkout –b branch-with-edits
@@ -31,7 +24,7 @@ These are the detailed steps:
     ```
     $ git commit –a –m “Edits to the Learning Lab writing guidelines for DevNet”
     ```
-1. Push your commit to the forked remote, named origin:
+1. Push your commit to a remote mapped to the original repository in this example, named origin:
     ```
     $ git push origin branch-with-edits
     ```
