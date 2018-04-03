@@ -12,7 +12,7 @@ When your lab files are ready to be published, let one of the Learning Lab admin
 
   * repo name
   * lab title
-  * lab ID
+  * lab ID (must use kebab-case)
 
 Ask the admin to publish your lab for review to the DevNet <a target="_blank" href="https://learninglabs.cisco.com:8867">Learning Lab staging server</a> (notice that the staging server is on port number 8867 and requires Cisco VPN connection). Staging gives you and others a chance to review the content before publishing to the production server.
 
