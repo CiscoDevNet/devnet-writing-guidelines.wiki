@@ -6,7 +6,7 @@
 1. Modify the template with your content.
 1. On Github, under the [CiscoDevNet](https://github.com/CiscoDevNet) organization, add the lab files you just created to: 
   * an existing repo, or 
-  * a repo that you created
+  * a repo that DevNet created for you
 
 When your lab files are ready to be published, let one of the Learning Lab admins know the following information:
 
