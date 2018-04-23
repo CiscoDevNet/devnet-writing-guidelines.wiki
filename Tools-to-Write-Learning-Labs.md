@@ -23,6 +23,16 @@ Files, that make up the Learning Labs, consist of a text formatted with certain 
 **Cons**
 * Needs license
 
+Visual Studio Code [Download](https://code.visualstudio.com/)
+**Pros**
+* Lightweight environment for coding (or writing Markdown)
+* Available on Mac OS, Linux or Windows
+* Github Client integration
+* Great Markdown preview features native in the editor
+* Intuitive operation and structure
+
+**Cons**
+* N/A
 
 ### Online Tools
 Nowadays, internet can be leveraged to achieve almost any tasks. Below are tools that can assist in content developing process.
