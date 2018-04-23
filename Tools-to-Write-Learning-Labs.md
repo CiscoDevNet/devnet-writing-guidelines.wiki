@@ -9,27 +9,28 @@ Files, that make up the Learning Labs, consist of a text formatted with certain 
 #### [Atom](https://atom.io/)
 **Pros**
 * Free
-* Multi-platform
+* Available on Mac OS, Linux, or Windows
+* Use for coding or writing
 * Possible to extend the functionality with packages
+* Github Client integration
 
 **Cons**
 * N/A
 
 #### [SublimeText](http://www.sublimetext.com/3)
 **Pros**
-* Multi-platform
+* Available on Mac OS, Linux, or Windows
 * Possible to extend the functionality with packages
 
 **Cons**
 * Needs license
 
-Visual Studio Code [Download](https://code.visualstudio.com/)
+#### Visual Studio Code [Download](https://code.visualstudio.com/)
 **Pros**
-* Lightweight environment for coding (or writing Markdown)
-* Available on Mac OS, Linux or Windows
+* Use for coding or writing
+* Available on Mac OS, Linux, or Windows
 * Github Client integration
-* Great Markdown preview features native in the editor
-* Intuitive operation and structure
+* Markdown preview features native in the editor
 
 **Cons**
 * N/A
