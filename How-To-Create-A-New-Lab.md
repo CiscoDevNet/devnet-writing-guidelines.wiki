@@ -6,6 +6,7 @@
 ```
 cookiecutter https://github.com/kecorbin/cookiecutter-devnet-learning-lab
 ```
+Note: If you are creating a new repo with multiple labs to make a module, refer to https://github.com/kecorbin/cookiecutter-devnet-learning-module
 1. Answer the `cookiecutter` prompts as needed, and then modify the template files with your content, trying to write one step per Markdown file.
 1. On Github, under the [CiscoDevNet](https://github.com/CiscoDevNet) organization, add the lab files you just created to: 
   * an existing repo, or 
