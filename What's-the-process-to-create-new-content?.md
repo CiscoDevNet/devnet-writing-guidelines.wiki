@@ -5,7 +5,11 @@ DRAFT - this page is in the process of being written.
 
    2) Draft  -->  
 
-   3) Publish on STAGE -->  4) Review & Approve  -->  5) Publish on PROD
+   3) Publish on STAGE -->  
+
+   4) Review & Approve  -->
+ 
+   5) Publish on PROD
 
 # How do I propose a new lab, module or track?
 
