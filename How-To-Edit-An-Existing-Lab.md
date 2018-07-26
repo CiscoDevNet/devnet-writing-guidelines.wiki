@@ -14,8 +14,14 @@ These are the detailed steps:
 1. Locate the GitHub repo containing the source content for the lab. If you need to determine where the existing source is, contact an admin for Learning Labs. They can search for the Lab ID in the Admin UI and then locate the repo.
 For example, to edit the public learning lab howto at https://learninglabs.cisco.com/lab/learning-labs-howto/step/1, go to the public GitHub repo for that particular Learning Lab at  https://github.com/CiscoDevNet/devnet-writing-guidelines.
 1. Write an Issue in the GitHub repo explaining what the bug is that you intend to fix. Write a comment that you plan to fix it. For example, https://github.com/CiscoDevNet/coding-series-learning-labs/issues/15 describes the change needed with a highlighted screenshot to illustrate the change.
-1. Clone the repository.
+1. Clone the repository. The example below shows an SSH clone, which requires that you have set up [SSH keys for GitHub](https://help.github.com/articles/connecting-to-github-with-ssh/).
+   ```
+   $ git clone git@github.com:CiscoDevNet/coding-series-learning-labs.git
+   ```
 1. Change directories in to the clone location.
+   ```
+   $ cd coding-series-learning-labs
+   ```
 1. Check out a new branch based on the master branch:
     ```
     $ git checkout –b branch-with-edits
