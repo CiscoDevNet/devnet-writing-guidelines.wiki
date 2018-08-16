@@ -12,13 +12,13 @@ preview:
 ```
 
 1. Make sure you have Docker installed locally. If not, install Docker for your operating system.
-```
-$ docker -v
-```
+   ```
+   $ docker -v
+   ```
 1. In the root of the repository, run:
-```
-$ make preview
-```
+   ```
+   $ make preview
+   ```
 1. Open a browser window with the URL: `http://localhost:9000`.
 1. Click a folder to find the Markdown file you want to preview.
 1. When you are done previewing, type `Ctrl+C` to stop running the Docker container.
