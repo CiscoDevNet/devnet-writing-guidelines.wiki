@@ -8,3 +8,5 @@ When a Learning Lab has reached an expiration due to a product end-of-life, or b
 1. In the lab page, clear the Active checkbox.
 1. Close the Issue in the GitHub repo, writing a comment to let the maintainer know the Learning Lab has been retired.
  
+
+TODO: Document how to do redirects to a new lab, module, or track
