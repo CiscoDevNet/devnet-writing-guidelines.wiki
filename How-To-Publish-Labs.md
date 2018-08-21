@@ -28,7 +28,8 @@ If you need to change owners or the Token for the repo, follow these steps:
 
 Staging requires a Cisco VPN connection and uses the 8867 port. The production and staging servers are not completely identical and can be synchronized.
 
+For staging, go to [https://learninglabs.cisco.com:8867/publishing/gits](https://learninglabs.cisco.com:8867/publishing/gits) and search for the *exact repo name* (it doesn't do search on partial names).
+
 ## Logging into the server
 
 Contact a current Learning Labs administrator for access to the staging or production servers.
-
