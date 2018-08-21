@@ -12,7 +12,7 @@ To publish a lab, the repo must be in the CiscoDevNet namespace on GitHub. Often
    1. Fill in the form including Token, Owner/User, and Repo Name. Token here is a GitHub token created by a Learning Labs admin (Profile > Developer Settings > Personal access tokens) and fully scoped for OAuth. Typically this token has been held by Paul Zimmerman. Owner is the organization name, CiscoDevNet. Repo Name is the GitHub repo name.
    1. Click or clear Active depending on whether you want the Lab to publish immediately.
 1. If the lab has previously been published, content is changed through the GitHub repo and a release created in GitHub, and then published again:
-   1. On the Gits tab, search for the GitHub repo you want to publish.
+   1. On the Gits tab, search for the GitHub repo you want to publish. You must use the exact repository reference including hyphens, such as `devnet-alexa-skill`.
    1. In the Actions column on the Gits tab, click the blue forward arrow icon.
    1. In the Actions column on the Gits > Releases tab, click the blue triangle icon that corresponds to the release tag you want to release.
    1. Check the repo name and Release Tag value, and then click the Yes button to start publishing.
