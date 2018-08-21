@@ -3,7 +3,8 @@
 To publish a lab, the repo must be in the CiscoDevNet namespace on GitHub. Often this requirement means the author should fork their repo to CiscoDevNet.
 
 1. Go to the repo where the labs is stored.
-1. Create a release. The numbering should follow x.y or x.y.z versioning. For releases intended for staging, use a GitHub tag nomenclature to indicate it with semver.org as the standard: use x.y.z–staging for staging, and use x.y.z–rc for release candidate, and x.y.z for production. (Where final release candidate content tag, such as rc2 and stable x.y.z is identical.) 
+1. Create a release using GitHub on the Releases tab for the repo. 
+   The numbering should follow x.y or x.y.z versioning. For releases intended for staging, use a GitHub tag nomenclature to indicate it with semver.org as the standard: use x.y.z–staging for staging, and use x.y.z–rc for release candidate, and x.y.z for production. (Where final release candidate content tag, such as rc2 and stable x.y.z is identical.) 
 1. Log in to the appropriate server (production or [staging](https://learninglabs.cisco.com:8867)). Staging requires a Cisco VPN connection.
 1. From the admin menu (gear icon in upper right corner), select **Manage Gits**.
 1. If the lab has never been published on this server:
