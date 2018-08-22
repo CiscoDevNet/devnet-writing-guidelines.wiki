@@ -2,7 +2,9 @@
 
 To publish a lab, the repo must be in the CiscoDevNet namespace on GitHub. Often this requirement means the author should fork their repo to CiscoDevNet.
 
-1. Go to the repo where the labs is stored.
+After all work has been done and merged:
+
+1. Go to the repo where the labs are stored.
 1. Create a release using GitHub on the Releases tab for the repo. 
 1. Enter a version number. The numbering should follow x.y or x.y.z versioning. For releases intended for staging, use a GitHub tag nomenclature to indicate it with semver.org as the standard: use x.y.z–staging for staging, and use x.y.z–rc for release candidate, and x.y.z for production. (Where final release candidate content tag, such as rc2 and stable x.y.z is identical.) Example: v0.83.
 1. Use a Release title that describes the collection of changes in the release, such as "Edits prior to GSX 2018" to indicate the reason for the release.
