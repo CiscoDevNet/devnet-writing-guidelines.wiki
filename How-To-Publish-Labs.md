@@ -7,20 +7,20 @@ After all work has been done and merged:
 ## Perform Release Work in GitHub Repo
 
 1. Go to the GutHub repo where the labs are stored.
-1. Click "Releases" (over the colored bar, second from the right).
+1. Click **Releases** (over the colored bar, second from the right).
 1. On the Release page for that repo, note the current version number (example: v0.82).
 1. Click the **Draft a new release** button.
-1. Enter a version number for this release, following the x.y or x.y.z versioning, incrementing the number appropriately. Example: v0.83.
-1. Use a Release title that describes the collection of changes in the release, such as "Edits prior to GSX 2018" to indicate the reason for the release.
+1. Enter a version number for this release, following the x.y or x.y.z versioning scheme, incrementing the number appropriately. Example: v0.83.
+1. Use a Release title that describes the collection of changes in the release (such as "Edits prior to GSX 2018") to indicate the reason for the release.
 1. Enter any additional information in the text box.
 1. If this release is only for fellow DevNet team members to look at (rather than DevNet end users), check the "This is a pre-release" box. 
-1. Click "Publish Release".
+1. Click **Publish Release**.
 
 ## Promote Release to Staging or Production
    
 1. Login to the appropriate server (production or [staging](https://learninglabs.cisco.com:8867)). Staging requires a Cisco VPN connection.
 1. From the admin menu (gear icon in upper right corner next to your login name), select **Manage Gits**. (Note: You must have Admin rights to access the git repository on the staging or production servers.)
-1. If you have Admin rights but the Git page is not appearing, trying logging in on a Private/Ingognito web browser page.
+1. If you have Admin rights but the Git page is not appearing, trying logging in on a Private/Ingognito web browser page and selecting **Manage Gits**.
 1. If the lab has never been published on this server:
    1. Click `New Git`.
    1. Fill in the form including Token, Owner/User, and Repo Name. Token here is a GitHub token created by a Learning Labs admin (Profile > Developer Settings > Personal access tokens) and fully scoped for OAuth. Typically this token has been held by Paul Zimmerman. Owner is the organization name, CiscoDevNet. Repo Name is the GitHub repo name.
