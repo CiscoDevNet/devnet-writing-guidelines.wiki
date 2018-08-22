@@ -4,11 +4,16 @@ To publish a lab, the repo must be in the CiscoDevNet namespace on GitHub. Often
 
 After all work has been done and merged:
 
+## Perform Release Work in GitHub Repo
+
 1. Go to the GutHub repo where the labs are stored.
 1. Click "Releases" (over the colored bar, second from the right).
+1. On the Release page for that repo, note the current version number (example: v0.82).
 1. Click the **Draft a new release** button.
-1. Enter a version number. The numbering should follow x.y or x.y.z versioning. For releases intended for staging, use a GitHub tag nomenclature to indicate it with semver.org as the standard: use x.y.z–staging for staging, and use x.y.z–rc for release candidate, and x.y.z for production. (Where final release candidate content tag, such as rc2 and stable x.y.z is identical.) Example: v0.83.
+1. Enter a version number for this release, following the x.y or x.y.z versioning, incrementing the number appropriately. Example: v0.83. (Where final release candidate content tag, such as rc2 and stable x.y.z is identical.) 
 1. Use a Release title that describes the collection of changes in the release, such as "Edits prior to GSX 2018" to indicate the reason for the release.
+
+## Promote Release to Staging or Production
    
 1. Log in to the appropriate server (production or [staging](https://learninglabs.cisco.com:8867)). Staging requires a Cisco VPN connection.
 1. From the admin menu (gear icon in upper right corner), select **Manage Gits**.
