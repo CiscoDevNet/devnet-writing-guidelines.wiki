@@ -20,18 +20,18 @@ After all work has been done and merged:
    
 1. Login to the appropriate server (production or [staging](https://learninglabs.cisco.com:8867)). Staging requires a Cisco VPN connection.
 1. From the admin menu (gear icon in upper right corner next to your login name), select **Manage Gits**. (Note: You must have Admin rights to access the git repository on the staging or production servers.)
+1. If you have Admin rights but the Git page is not appearing, trying logging in on a Private/Ingognito web browser page.
 1. If the lab has never been published on this server:
    1. Click `New Git`.
    1. Fill in the form including Token, Owner/User, and Repo Name. Token here is a GitHub token created by a Learning Labs admin (Profile > Developer Settings > Personal access tokens) and fully scoped for OAuth. Typically this token has been held by Paul Zimmerman. Owner is the organization name, CiscoDevNet. Repo Name is the GitHub repo name.
    1. Click or clear Active depending on whether you want the Lab to publish immediately.
 1. If the lab has previously been published, content is changed through the GitHub repo and a release created in GitHub, and then published again:
    1. On the Gits tab, search for the GitHub repo you want to publish. You must use the exact repository reference including hyphens, such as `devnet-alexa-skill`.
-   1. In the Actions column on the Gits tab, click the blue forward arrow icon.
-   1. In the Actions column on the Gits > Releases tab, click the blue triangle icon that corresponds to the release tag you want to release.
-   1. Check the repo name and Release Tag value, and then click the Yes button to start publishing.
-   1. Check the number of labs ready to publish and then click Next Step.
-   1. Select or clear the checkboxes next to the labs you want to publish.
-
+   1. In the Actions column on the Gits tab, click the blue forward arrow icon. (Do *not* click on the hyperlinked name of the repo; this will just bring up a 404 error.)
+   1. In the Actions column on the Gits > Releases tab, click the blue triangle icon that corresponds to the release tag you want to release. (Do *not* click on the hyperlinked version number; this will also bring up a 404 error.)
+   1. On the resulting page, check the repo name and Release Tag value, and then click the **Yes** button to start publishing.
+   1. Check the number of labs ready to publish and then click **Next Step**.
+   1. Select or clear the checkboxes next to the labs you want to publish and click **Publish Now**.
 
 If you need to change owners or the Token for the repo, follow these steps:
    1. In the Actions menu, to change settings overall for that repository, click the edit icon (blue pencil).
