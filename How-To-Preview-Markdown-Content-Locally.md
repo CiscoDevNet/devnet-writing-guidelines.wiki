@@ -15,6 +15,9 @@ preview:
    ```
    $ docker -v
    ```
+1. Connect to Cisco VPN using AnyConnect, for example.
+1. Open a Terminal window and change directories to the root of the repository.
+1. Make sure that a `Makefile` like the one above is available in the repository. If it's not there, add it.
 1. In the root of the repository, run:
    ```
    $ make preview
@@ -22,3 +25,5 @@ preview:
 1. Open a browser window with the URL: `http://localhost:9000`.
 1. Click a folder to find the Markdown file you want to preview.
 1. When you are done previewing, type `Ctrl+C` to stop running the Docker container.
+
+> Note: If you use `/posts/files/lab-id/assets/images/filename.png` references for images, they will preview correctly in the local previewer. However, we want to make the references `assets/images/filename.png` so that you can preview them on GitHub itself.
