@@ -33,22 +33,24 @@ If the lab has never been published on this server:
    1. Owner is the organization name, `CiscoDevNet`. 
    1. Repo Name is the GitHub repo name.
    1. Choose **Publisher** in the **Permissions** list if you don't see the DevNet SME in the list.
-1. Click or clear Active depending on whether you want the Lab to publish immediately.
+   1. Click or clear Active depending on whether you want the Lab to publish immediately.
 
-### Previously Published Gits
+### New and Previously Published Gits
 
-1. If the lab has previously been published, content is changed through the GitHub repo and a release created in GitHub, and then published again:
-   1. On the Gits tab, search for the GitHub repo you want to publish. You must use the exact repository reference including hyphens, such as `devnet-alexa-skill`.
-   1. In the Actions column on the Gits tab, click the blue forward arrow icon. (Do *not* click on the hyperlinked name of the repo; this will just bring up a 404 error.)
-   1. In the Actions column on the Gits > Releases tab, click the blue triangle icon that corresponds to the release tag you want to release. (Do *not* click on the hyperlinked version number; this will also bring up a 404 error.)
-   1. On the resulting page, check the repo name and Release Tag value, and then click the **Yes** button to start publishing.
-   1. Check the number of labs ready to publish and then click **Next Step**.
-   1. Select or clear the checkboxes next to the labs you want to publish and click **Publish Now**.
+If the lab has previously been published, content is changed through the GitHub repo and a release created in GitHub, and then published again:
+
+1. On the **Gits** tab, search for the GitHub repo you want to publish. You must use the exact repository reference including hyphens, such as `devnet-alexa-skill`.
+1. In the Actions column on the Gits tab, click the blue forward arrow icon. (Do *not* click on the hyperlinked name of the repo; this will just bring up a 404 error.)
+1. In the Actions column on the Gits > Releases tab, click the blue triangle icon that corresponds to the release tag you want to release. (Do *not* click on the hyperlinked version number; this will also bring up a 404 error.)
+1. On the resulting page, check the repo name and Release Tag value, and then click the **Yes** button to start publishing.
+1. Check the number of labs ready to publish and then click **Next Step**.
+1. Select or clear the checkboxes next to the labs you want to publish and click **Publish Now**.
 
 If you need to change owners or the Token for the repo, follow these steps:
    1. In the Actions menu, to change settings overall for that repository, click the edit icon (blue pencil).
    1. Click or clear Active depending on whether you want the Lab to publish a release and be available for selection in Modules and Tracks.
    1. On the Labs tab, you can only set active to true or false and whitelist a lab on this page. If you click Whitelist, fill in the DevNet user names that you want to access the lab.
+
 ## Production versus Staging server
 
 Staging requires a Cisco VPN connection and uses the 8867 port. The production and staging servers are not completely identical and can be synchronized.
