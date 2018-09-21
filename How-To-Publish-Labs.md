@@ -23,7 +23,7 @@ After all work has been done and merged:
 1. If you have Admin rights but the Git page is not appearing, trying logging in on a Private/Ingognito web browser page and selecting **Manage Gits**.
 1. If the lab has never been published on this server:
    1. Click `New Git` on the top right.
-   1. Fill in the form including Token, Owner/User, and Repo Name. Token here is a GitHub token created by a Learning Labs admin (Profile > Developer Settings > Personal access tokens) and fully scoped for OAuth. Typically this token has been held by Paul Zimmerman. Owner is the organization name, CiscoDevNet. Repo Name is the GitHub repo name.
+   1. Fill in the form including Token, Owner/User, and Repo Name. Token here is a GitHub token created by a Learning Labs admin (In GitHub, select **Profile** from your icon menu, then **Developer Settings** at the bottom, then select **Personal access tokens** and click **Generate new token**; you will then need to enter your GitHub password to generate a token, and then select *all* the top level boxes for the token, then click **Generate token**). Owner is the organization name, CiscoDevNet. Repo Name is the GitHub repo name.
    1. Click or clear Active depending on whether you want the Lab to publish immediately.
 1. If the lab has previously been published, content is changed through the GitHub repo and a release created in GitHub, and then published again:
    1. On the Gits tab, search for the GitHub repo you want to publish. You must use the exact repository reference including hyphens, such as `devnet-alexa-skill`.
