@@ -52,6 +52,11 @@ If you need to change owners or the Token for the repo, follow these steps:
    1. Click or clear Active depending on whether you want the Lab to publish a release and be available for selection in Modules and Tracks.
    1. On the Labs tab, you can only set active to true or false and whitelist a lab on this page. If you click Whitelist, fill in the DevNet user names that you want to access the lab.
 
+### Creating a new Module
+
+If you need to create an entire new module, rather than individual labs:
+1. Go to the **Modules** tab and click **+ New Module**.
+
 ## Production versus Staging server
 
 Staging requires a Cisco VPN connection and uses the 8867 port. The production and staging servers are not completely identical and can be synchronized.
