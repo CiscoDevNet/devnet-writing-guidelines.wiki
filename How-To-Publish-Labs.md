@@ -22,7 +22,7 @@ After all work has been done and merged:
 1. From the admin menu (gear icon in upper right corner next to your login name), select **Manage Gits**. (Note: You must have Admin rights to access the git repository on the staging or production servers.)
 1. If you have Admin rights but the Git page is not appearing, trying logging in on a Private/Ingognito web browser page and selecting **Manage Gits**.
 1. If the lab has never been published on this server:
-   1. Click `New Git`.
+   1. Click `New Git` on the top right.
    1. Fill in the form including Token, Owner/User, and Repo Name. Token here is a GitHub token created by a Learning Labs admin (Profile > Developer Settings > Personal access tokens) and fully scoped for OAuth. Typically this token has been held by Paul Zimmerman. Owner is the organization name, CiscoDevNet. Repo Name is the GitHub repo name.
    1. Click or clear Active depending on whether you want the Lab to publish immediately.
 1. If the lab has previously been published, content is changed through the GitHub repo and a release created in GitHub, and then published again:
