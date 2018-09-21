@@ -17,14 +17,26 @@ After all work has been done and merged:
 1. Click **Publish Release**.
 
 ## Promote Release to Staging or Production
+
+### Preliminary
    
 1. Login to the appropriate server (production or [staging](https://learninglabs.cisco.com:8867)). Staging requires a Cisco VPN connection.
 1. From the admin menu (gear icon in upper right corner next to your login name), select **Manage Gits**. (Note: You must have Admin rights to access the git repository on the staging or production servers.)
 1. If you have Admin rights but the Git page is not appearing, trying logging in on a Private/Ingognito web browser page and selecting **Manage Gits**.
-1. If the lab has never been published on this server:
-   1. Click `New Git` on the top right.
-   1. Fill in the form including Token, Owner/User, and Repo Name. Token here is a GitHub token created by a Learning Labs admin (In GitHub, select **Profile** from your icon menu, then **Developer Settings** at the bottom, then select **Personal access tokens** and click **Generate new token**; you will then need to enter your GitHub password to generate a token, and then select *all* the top level boxes for the token, then click **Generate token**). Owner is the organization name, CiscoDevNet. Repo Name is the GitHub repo name. Choose **Publisher** in the **Permissions** list if you don't see the DevNet SME in the list.
-   1. Click or clear Active depending on whether you want the Lab to publish immediately.
+
+### For New Git Repos
+
+If the lab has never been published on this server:
+1. Click **New Git** on the top right.
+1. Fill in the **Gits** tab of the New Git form including Token, Owner/User, and Repo Name. 
+   1. Token here is a GitHub token created by a Learning Labs admin (In GitHub, select **Profile** from your icon menu, then **Developer Settings** at the bottom, then select **Personal access tokens** and click **Generate new token**; you will then need to enter your GitHub password to generate a token, and then select *all* the top level boxes for the token, then click **Generate token**).
+   1. Owner is the organization name, `CiscoDevNet`. 
+   1. Repo Name is the GitHub repo name.
+   1. Choose **Publisher** in the **Permissions** list if you don't see the DevNet SME in the list.
+1. Click or clear Active depending on whether you want the Lab to publish immediately.
+
+### Previously Published Gits
+
 1. If the lab has previously been published, content is changed through the GitHub repo and a release created in GitHub, and then published again:
    1. On the Gits tab, search for the GitHub repo you want to publish. You must use the exact repository reference including hyphens, such as `devnet-alexa-skill`.
    1. In the Actions column on the Gits tab, click the blue forward arrow icon. (Do *not* click on the hyperlinked name of the repo; this will just bring up a 404 error.)
