@@ -29,18 +29,19 @@ After all work has been done and merged:
 If the lab has never been published on this server:
 1. Click **New Git** on the top right.
 1. Fill in the **Gits** tab of the New Git form including Token, Owner/User, and Repo Name. 
-   1. Token here is a GitHub token created by a Learning Labs admin (In GitHub, select **Profile** from your icon menu, then **Developer Settings** at the bottom, then select **Personal access tokens** and click **Generate new token**; you will then need to enter your GitHub password to generate a token, and then select *all* the top level boxes for the token, then click **Generate token**).
+   1. Token here is a GitHub token created by a Learning Labs admin. If you don't have one already, in GitHub, select **Profile** from your icon menu, then **Developer Settings** at the bottom, then select **Personal access tokens** and click **Generate new token**; you will then need to enter your GitHub password to generate a token, select *all* the top level boxes for the token, then click **Generate token**).
    1. Owner is the organization name, `CiscoDevNet`. 
    1. Repo Name is the GitHub repo name.
-   1. Choose **Publisher** in the **Permissions** list if you don't see the DevNet SME in the list.
-   1. Click or clear Active depending on whether you want the Lab to publish immediately.
+   1. In the **Permissions** list, choose the DevNet SME responsible for the lab, or **Publisher** if you don't see the SME in the list.
+   1. If this is part of a particular learning track, find and select the proper track under the **Modules** tab.
+   1. Click or clear **Active** flag depending on whether you want the Lab to publish immediately.
 
-### New and Previously Published Gits
+### For Both New and Previously Published Gits
 
 If the lab has previously been published, content is changed through the GitHub repo and a release created in GitHub, and then published again:
 
 1. On the **Gits** tab, search for the GitHub repo you want to publish. You must use the exact repository reference including hyphens, such as `devnet-alexa-skill`.
-1. In the Actions column on the Gits tab, click the blue forward arrow icon. (Do *not* click on the hyperlinked name of the repo; this will just bring up a 404 error.)
+1. In the **Actions** column on the **Gits** tab, click the blue forward arrow icon. (Do *not* click on the hyperlinked name of the repo; this will just bring up a 404 error.)
 1. In the Actions column on the Gits > Releases tab, click the blue triangle icon that corresponds to the release tag you want to release. (Do *not* click on the hyperlinked version number; this will also bring up a 404 error.)
 1. On the resulting page, check the repo name and Release Tag value, and then click the **Yes** button to start publishing.
 1. Check the number of labs ready to publish and then click **Next Step**.
