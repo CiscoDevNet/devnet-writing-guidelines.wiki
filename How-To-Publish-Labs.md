@@ -56,6 +56,7 @@ If you need to change owners or the Token for the repo, follow these steps:
 
 If you need to create an entire new module, rather than individual labs:
 1. Go to the **Modules** tab and click **+ New Module**.
+1. TBD
 
 ## Production versus Staging server
 
