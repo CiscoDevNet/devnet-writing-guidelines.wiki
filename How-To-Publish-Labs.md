@@ -1,6 +1,6 @@
 # To publish a lab:
 
-To publish a lab, the repo must be in the CiscoDevNet namespace on GitHub. Often this requirement means the author should fork their repo to CiscoDevNet.
+To publish a lab, the repo must be in the CiscoDevNet namespace on GitHub. Often this requirement means the author should fork their repo to CiscoDevNet. The user must also have write permissions on the repo in question.
 
 After all work has been done and merged:
 
