@@ -9,6 +9,7 @@
   * [How To Preview Markdown Content Locally](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/How-To-Preview-Markdown-Content-Locally)
   * [How To Edit an Existing Lab](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/How-To-Edit-An-Existing-Lab)
   * [How To Publish a Lab](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/How-To-Publish-Labs)
+  * [How to Redirect a Learning Lab to a new Lab ID](https://github.com/CiscoDevNet/devnet-writing-guidelines/wikiHow-to-Redirect-a-Learning-Lab-to-a-new-Lab-ID)
   * [How To Delete and Archive a Learning Lab](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/How-to-Delete-and-Archive-Learning-Lab)
   * [Learning Lab Style Guide](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/Lab-Style-Guide)
 * [Coding Guidelines](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/Coding-Guidelines)
