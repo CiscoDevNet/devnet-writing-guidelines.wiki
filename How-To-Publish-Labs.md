@@ -20,7 +20,7 @@ After all work has been done and merged:
 
 ### Preliminary
    
-1. Login to the appropriate server (production or [staging](https://learninglabs.cisco.com:8867)). Staging requires a Cisco VPN connection.
+1. Login to the appropriate server ([production](https://learninglabs.cisco.com) or [staging](https://learninglabs.cisco.com:8867)). Staging requires a Cisco VPN connection. (Note: If you just pushed a lab in production, you may need to open a private/incognito window to log into production, as the browser may keep the staging token active.)
 1. From the admin menu (gear icon in upper right corner next to your login name), select **Manage Gits**. (Note: You must have Admin rights to access the git repository on the staging or production servers.)
 1. If you have Admin rights but the Git page is not appearing, trying logging in on a Private/Ingognito web browser page and selecting **Manage Gits**.
 
