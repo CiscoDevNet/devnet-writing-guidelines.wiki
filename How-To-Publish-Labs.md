@@ -6,7 +6,7 @@ After all work has been done and merged:
 
 ## Perform Release Work in GitHub Repo
 
-1. Go to the GutHub repo where the labs are stored.
+1. Go to the GitHub repo where the labs are stored.
 1. Click **Releases** (over the colored bar, second from the right).
 1. On the Release page for that repo, note the current version number (example: v0.82).
 1. Click the **Draft a new release** button.
