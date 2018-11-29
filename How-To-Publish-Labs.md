@@ -24,7 +24,7 @@ Before you publish, your username must be added to the "Git" in the Learning Lab
    
 1. Login to the appropriate server ([production](https://learninglabs.cisco.com) or [staging](https://learninglabs.cisco.com:8867)). Staging requires a Cisco VPN connection. (Note: If you just pushed a lab in production, you may need to open a private/incognito window to log into production, as the browser may keep the staging token active.)
 1. From the admin menu (gear icon in upper right corner next to your login name), select **Manage Gits**. (Note: You must have Admin rights to access the git repository on the staging or production servers.)
-1. If you have Admin rights but the Git page is not appearing, trying logging in on a Private/Ingognito web browser page and selecting **Manage Gits**.
+1. If you have Admin rights but the Git page is not appearing, trying logging in on a Private/Incognito web browser page and selecting **Manage Gits**.
 
 ### For New Git Repos
 
@@ -52,13 +52,17 @@ If the lab has previously been published, content is changed through the GitHub 
 If you need to change owners or the Token for the repo, follow these steps:
    1. In the Actions menu, to change settings overall for that repository, click the edit icon (blue pencil).
    1. Click or clear Active depending on whether you want the Lab to publish a release and be available for selection in Modules and Tracks.
-   1. On the Labs tab, you can only set active to true or false and whitelist a lab on this page. If you click Whitelist, fill in the DevNet user names that you want to access the lab.
+   1. On the Labs tab, you can only set active to true or false and whitelist a lab on this page. If you click Whitelist, fill in the DevNet usernames that you want to access the lab.
 
 ### Creating a new Module
 
 If you need to create an entire new module, rather than individual labs:
 1. Go to the **Modules** tab and click **+ New Module**.
-1. TBD
+1. Fill out the required fields in the web form, including Module Title, Description, and Permalink. The Permalink becomes the URL and should be unique. Use a Feedback link for DevNet Express modules and link to the public GitHub repo where Issues will be collected.
+1. Look up the Hex value for the color category for the Module. For example, Cloud color category is rgb(62, 143, 201), which is #3E8FC9 (blue). Use that Hex value for the Background Header Color.
+1. Press Ctrl+F to search within the page for the Lab ID you want to add to the module. 
+1. Once the Lab ID is located, drag and drop the lab into the **Labs** area under **Selected Labs**.
+1. Click **Create Module** to create and save the new Module. 
 
 ## Production versus Staging server
 
