@@ -16,7 +16,9 @@ After all work has been done and merged:
 1. If this release is only for fellow DevNet team members to look at (rather than DevNet end users), check the "This is a pre-release" box. 
 1. Click **Publish Release**.
 
-## Promote Release to Staging or Production
+## Publish Release to Staging or Production
+
+Before you publish, your username must be added to the "Git" in the Learning Labs system by an admin. If you cannot see any Gits in the "Search Gits" window, your username has not been added to any "Gits."
 
 ### Preliminary
    
