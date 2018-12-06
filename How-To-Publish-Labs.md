@@ -10,7 +10,7 @@ After all work has been done and merged:
 1. Click **Releases** (over the colored bar, second from the right).
 1. On the Release page for that repo, note the current version number (example: v0.82).
 1. Click the **Draft a new release** button.
-1. Enter a version number for this release, following the x.y or x.y.z versioning scheme, incrementing the number appropriately. Example: v0.83.
+1. Enter a version number for this release, following the x.y or x.y.z versioning scheme, incrementing the number appropriately. Example: v0.83. If you are publishing a Pre-release to the staging server, append `-staging` to the release name.
 1. Use a Release title that describes the collection of changes in the release (such as "Edits prior to GSX 2018") to indicate the reason for the release.
 1. Enter any additional information in the text box.
 1. If this release is only for fellow DevNet team members to look at (rather than DevNet end users), check the "This is a pre-release" box. 
