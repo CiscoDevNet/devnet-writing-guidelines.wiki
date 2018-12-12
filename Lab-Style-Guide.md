@@ -8,6 +8,14 @@ For the sake of consistency, we require that you as an author include the follow
 * Prerequisites
 * Step Nn
 
+### Capitalization
+
+The following terms are capitalized when referring to Learning Labs components:
+
+* Learning Lab
+* Track
+* Module
+
 ### Objectives
 
 Use a bullet list to explain the learning objectives of the lab. These are the skills or knowledge you expect the student to walk away with after completing the lab. Make this short and to the point. Typically there are 1-4 objectives. List the objectives in the same order that the topics are covered in the lab.
