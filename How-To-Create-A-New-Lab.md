@@ -1,7 +1,7 @@
 # To create a new lab:
 
-1. Read through the lab: [Writing Learning Labs](https://learninglabs.cisco.com:8867/lab/00-labs-01-getting_started/step/1)
-1. For reference, look at the [Basic Lab Template](https://learninglabs.cisco.com:8867/lab/00-basic-02-basic_template/step/1). That gives you an idea of how the template looks when rendered on the DevNet Learning Lab staging server. 
+1. Read through the lab: [Writing Learning Labs](https://testing-developer.cisco.com/learning/lab/00-labs-01-getting_started/step/1). Link available behind Cisco network only.
+1. For reference, look at the [Basic Lab Template](https://testing-developer.cisco.com/learning/lab/00-basic-02-basic_template/step/1). That gives you an idea of how the template looks when rendered on the DevNet Learning Lab staging server. 
 1. Either copy the files of the Basic Lab Template from the [files in Github](https://github.com/CiscoDevNet/devnet-guidelines/tree/master/labs) to your local workspace or install the Python-based cookie-cutter package with `pip install cookiecutter` and then use the `cookie-cutter` template at https://github.com/CiscoDevNet/cookiecutter-devnet-learning-lab with this command:
    ```
    cookiecutter https://github.com/CiscoDevNet/cookiecutter-devnet-learning-lab
