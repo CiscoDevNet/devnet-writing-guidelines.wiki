@@ -5,8 +5,5 @@ When a Learning Lab has reached an expiration due to a product end-of-life, or b
 1. Write an update to the README in the repo with this note:
     ````With the ever changing and updating nature of a DevNet Learning Labs, this lab in this repo has been retired: <name of lab>.````
 1. In the Learning Labs Admin interface, find the labs to retire. Click the lab title to go to the Lab page.
-1. In the lab page, clear the Active checkbox.
+1. In the Lab page, clear the Active checkbox. (Note: you also want to reflect the active:false in the JSON file for the Lab in the GitHub repo.)
 1. Close the Issue in the GitHub repo, writing a comment to let the maintainer know the Learning Lab has been retired.
- 
-
-TODO: Document how to do redirects to a new lab, module, or track
