@@ -2,7 +2,6 @@
 * [DevNet Programming Task Force](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/DevNet-Programming-Task-Force-(DPTF))
 * [Guideline Manifesto](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/devnet-writing-guideline-manifesto)
 * Writing Guidelines
-  * [What's the process to create new content?](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/What's-the-process-to-create-new-content%3F)
   * [How To Create a Lab](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/How-To-Create-A-New-Lab)
   * [How To Edit an Existing Lab](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/How-To-Edit-An-Existing-Lab)
   * [How To Create a Module](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/How-To-Create-A-Module)
