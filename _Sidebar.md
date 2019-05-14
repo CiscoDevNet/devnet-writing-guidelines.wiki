@@ -1,5 +1,4 @@
 * [Home](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki)
-* [DevNet Programming Task Force](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/DevNet-Programming-Task-Force-(DPTF))
 * [Guideline Manifesto](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/devnet-writing-guideline-manifesto)
 * Writing Guidelines
   * [How To Create a Lab](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/How-To-Create-A-New-Lab)
@@ -11,6 +10,7 @@
   * [How To Delete and Archive a Learning Lab](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/How-to-Delete-and-Archive-Learning-Lab)
   * [Learning Lab Style Guide](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/Lab-Style-Guide)
 * [Coding Guidelines](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/Coding-Guidelines)
+  * [ARCHIVE: DevNet Programming Task Force](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/DevNet-Programming-Task-Force-(DPTF))
   * [Tools For Coding](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/Tools-For-Coding)
   * [Licensing Boilerplate](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/Licensing-Boilerplate)
   * [Code Directory Structure](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/Code-Directory-Structure)
