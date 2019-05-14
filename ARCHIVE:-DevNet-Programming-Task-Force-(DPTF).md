@@ -1,4 +1,4 @@
-The **DevNet Programming Task Force (DPTF)** is responsible for defining a core set of labs that represent DevNet's primer material and content covering programming fundamentals.
+The **DevNet Programming Task Force (DPTF)** was responsible for defining a core set of labs that represent DevNet's primer material and content covering programming fundamentals. This work is considered code-complete.
 
 **TOC (on this page)<br>**
   >  [Members](#members)<br>
