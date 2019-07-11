@@ -6,6 +6,7 @@
 * Writing Guidelines
   * [How To Create A Lab](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/How-To-Create-A-New-Lab)
   * [How To Edit An Existing Lab](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/How-To-Edit-An-Existing-Lab)
+  * [JSON File Parameters List](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/Learning-Labs-JSON-file-parameters)
   * [How To Preview Markdown Content Locally](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/How-To-Preview-Markdown-Content-Locally)
   * [How To Create A Module](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/How-To-Create-A-Module)
   * [How to customize the TOC](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/How-To-Customize-The-TOC)
