@@ -4,7 +4,10 @@
 | title      | Lab title, using Sentence case.                                                                                         |
 | slug       | Brief summary of what the lab teaches.                                                                                  |
 | time       | Number of minutes required to complete the lab.                                                                         |
-| byod       | true: Enables the blue "How To Setup Your Own Computer" banner on the lab. Typical setting. false: Disables the banner. |
+| byod       | Note: When there is no byod.html file, regardless of this setting, the system displays a yellow banner that says you must be at an event or Cisco Live! in order to complete the Lab.
+
+true: Enables the blue "How To Setup Your Own Computer" banner on the lab. Typical setting. 
+false: Disables the banner. |
 | files      | List of files that comprise the lab.                                                                                    |
 |    title   | Title for the page for that file, such as Step 1: Reading and writing files.                                            |
 |    file    | Name of the file for the page, such as 1.md.                                                                            |
