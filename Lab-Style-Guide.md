@@ -1,20 +1,22 @@
-Generally the Lab Style Guide follows the [Cisco Style Guide](https://www-author3.cisco.com/c/en/us/td/docs/general/style/guide/Latest/stylegd.html). 
+Generally the Lab Style Guide follows the [Cisco Style Guide](https://www-author3.cisco.com/c/en/us/td/docs/general/style/guide/Latest/stylegd.html). This link is available on a Cisco network only. 
 
 ### Headings
 
-For the sake of consistency, we require that you as an author include the following headings in every lab:
+For the sake of consistency, we require that authors include the following headings in every lab:
 
 * Objectives
 * Prerequisites
-* Step Nn
+* Step n: Title of step
 
 ### Capitalization
 
 The following terms are capitalized when referring to Learning Labs components:
 
 * Learning Lab
-* Track
 * Module
+* Track
+
+Generally the Learning Labs headings should follow initial capitalization, also known as "sentence case," which is described in the [Cisco Style Guide](https://www-author3.cisco.com/c/en/us/td/docs/general/style/guide/Latest/stylegd/style.html#11709).
 
 ### Objectives
 
