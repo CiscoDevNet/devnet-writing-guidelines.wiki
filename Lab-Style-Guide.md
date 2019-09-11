@@ -73,3 +73,23 @@ Try to start each step's description with a gerund, that is a verb ending with -
 >         ...
 
 The code types you can declare with triple backticks are documented in: http://highlightjs.readthedocs.io/en/latest/css-classes-reference.html
+
+### Images
+
+## When to use images
+
+Use diagrams sparingly. Use them when there is evidence of a complex process or workflow. Use them when there is a configuration or reference architecture that needs clarifying visually. Do not use diagrams when a workflow is simplistic or when the object can be explained in text. 
+
+Use screenshots sparingly and crop to the meaningful part of the screen. You may annotate screenshots but do so rarely, instead preferably the screenshot shows the meaningful action area of the screen.
+
+## How to create images
+
+Here are suggestions for tools and file formats. In open source communities, they use draw.io and require svg files to be stored with the source files, and output to png. For screenshots, .png is sufficient. You can use animated .gif files if you are willing to maintain those going forward and re-capturing when needed. SnagIt is a common tool for animated captures.
+
+## Image style
+
+Use a transparent background, landscape orientation, and ensure images are no wider than 900pt width and height.
+
+## Fonts on images
+
+Use Cisco Sans for any labels in an image. Font size must be 8 px or higher.
