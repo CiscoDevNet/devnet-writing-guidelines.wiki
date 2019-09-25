@@ -10,8 +10,9 @@ For the sake of consistency, we require that authors include the following headi
 
 ### Capitalization
 
-The following terms are capitalized when referring to Learning Labs components:
+The following terms are capitalized when referring to DevNet offerings:
 
+* Sandbox
 * Learning Lab
 * Module
 * Track
