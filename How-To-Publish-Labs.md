@@ -22,7 +22,7 @@ Before you publish, your username must be added to the "Git" in the Learning Lab
 
 ### Preliminary
    
-1. Login to the appropriate server ([production](https://learninglabs.cisco.com) or [staging](https://learninglabs.cisco.com:8867)). Staging requires a Cisco VPN connection. (Note: If you just pushed a lab in production, you may need to open a private/incognito window to log into production, as the browser may keep the staging token active.)
+1. Login to the appropriate server ([production](https://developer.cisco.com/learning) or [staging](https://testing-developer.cisco.com/learning)). Staging requires a Cisco VPN connection. (Note: If you just pushed a lab in production, you may need to open a private/incognito window to log into production, as the browser may keep the staging token active.)
 1. From the admin menu (gear icon in upper right corner next to your login name), select **Manage Gits**. (Note: You must have Admin rights to access the git repository on the staging or production servers.)
 1. If you have Admin rights but the Git page is not appearing, trying logging in on a Private/Incognito web browser page and selecting **Manage Gits**.
 
@@ -64,12 +64,13 @@ If you need to create an entire new module, rather than individual labs:
 1. Once the Lab ID is located, drag and drop the lab into the **Labs** area under **Selected Labs**.
 1. Click **Create Module** to create and save the new Module. 
 
-## Production versus Staging server
-
-Staging requires a Cisco VPN connection and uses the 8867 port. The production and staging servers are not completely identical and can be synchronized.
-
-For staging, go to [https://learninglabs.cisco.com:8867/publishing/gits](https://learninglabs.cisco.com:8867/publishing/gits) and search for the *exact repo name* (it doesn't do search on partial names).
-
 ## Logging into the server
 
 Contact a current Learning Labs administrator for access to the staging or production servers.
+
+## Production versus Staging server
+
+Staging requires a Cisco VPN connection and is on testing-developer.cisco.com/learning. The production and staging servers are not completely identical and can be synchronized.
+
+For staging, if you have access, go to [https://testing-developer.cisco.com/learning](https://testing-developer.cisco.com/learning/publishing/gits) and search for the *exact repo name* (it doesn't do search on partial names).
+
