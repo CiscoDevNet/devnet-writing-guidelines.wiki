@@ -94,3 +94,22 @@ Use a transparent background, landscape orientation, and ensure images are no wi
 ## Fonts on images
 
 Use Cisco Sans for any labels in an image. Font size must be 8 px or higher.
+
+## Command markup
+
+You should specify whether a command is in `bash` or a snippet of Python code that can be run in a Terminal window using these indicators.
+
+Triple-back-tick bash indicates that the command can be copied to the developer environment. You should not include the prompt such as `$` in the command.
+
+<pre>
+```bash
+python exercise1.py
+```
+</pre>
+
+Triple-back-tick python indicates that the command can be run in a Python IDE.
+
+<pre>
+```python
+def macaddresses_seek():
+```
