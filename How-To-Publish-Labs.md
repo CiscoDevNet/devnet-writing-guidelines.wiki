@@ -39,7 +39,11 @@ Ask a DevNet administrator for the Secret that is required for this webhook conf
    Under **Let me select individual events**, clear `Pushes` and select `Releases` 
 1. Click `Add webhook`.
 
-   On the bottom of the page, you can see the `Recent Deliveries` which logs all the events sent to the staging server.
+   On the bottom of the page, you can see the "Recent Deliveries" section, which logs all the events sent to the staging server. 
+
+**Troubleshooting the webhook integration**
+
+If you do not see your changes, it's possible that there's a JSON error or missing images, even though the service shows "200 OK" in the "Recent Deliveries" section. A DevNet admin can look at the build log if your changes do not appear on the staging server in a few minutes.
 
 ## Publish Release to Production
 
