@@ -1,7 +1,6 @@
 # Table Of Contents
 
 * [Home](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki)
-* [DevNet Programming Task Force](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/DevNet-Programming-Task-Force-(DPTF))
 * [Guideline Manifesto](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/devnet-writing-guideline-manifesto)
 * Writing Guidelines
   * [How To Create A Lab](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/How-To-Create-A-New-Lab)
@@ -23,5 +22,5 @@
   * [Code Conventions - Advanced](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/Code-Conventions-Advanced)
   * [Import Statements](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/import-statements)
   * Error Checking & Exception Handling
-* Language Specific Guidelines
+* Language-Specific Guidelines
   * [Python](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/Python)
