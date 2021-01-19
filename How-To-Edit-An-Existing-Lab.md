@@ -6,9 +6,10 @@ These are the high-level steps:
 1. Create a new branch to work on your changes locally.
 1. Submit a Pull Request (PR) to discuss your proposed changes. Note that your changes are reviewed using the [Cisco Style Guide](http://www-author.cisco.com/c/en/us/td/docs/general/style/guide/Latest/stylegd.html) for consistency.
 1. Assign a reviewer to the PR in the GitHub UI.
-1. Address any reviewer comments and amend your accordingly. 
+1. Address any reviewer comments and amend your PR accordingly. 
 1. If no one reviews for 2 days, send an email to a Learning Lab admin with a link to the PR.
 1. Self-merge a PR once it has been reviewed and approved.
+1. Create a release in GitHub once you have all changes made, and that release will be automatically published to the staging environment at https://testing-developer.cisco.com (available behind Cisco VPN only).
 
 These are the detailed steps:
 1. Locate the GitHub repo containing the source content for the lab. If you need to determine where the existing source is, contact an admin for Learning Labs. They can search for the Lab ID in the Admin UI and then locate the repo.
@@ -44,4 +45,4 @@ For example, to edit the public learning lab howto at https://developer.cisco.co
 1. Self-merge the PR once it has been approved by reviewers.
 
 
-Once the PR is merged by the reviewers, the reviewers create a release and then publish the release. The team can publish a release to staging as needed for output review.
+Once the PR is merged by the reviewers, create a release. For staging, the release is automatically published. For production, a DevNet team member can then publish the release. 
