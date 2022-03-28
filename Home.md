@@ -12,14 +12,4 @@
   * [How To Delete and Archive an Existing Lab](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/How-to-Delete-and-Archive-Learning-Lab)
   * [How To Publish A Lab](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/How-To-Publish-Labs)
   * [Lab Style Guide](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/Lab-Style-Guide)
-* [Coding Guidelines](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/Coding-Guidelines)
-  * [Tools For Coding](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/Tools-For-Coding)
-  * [Licensing Boilerplate](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/Licensing-Boilerplate)
-  * [Code Directory Structure](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/Code-Directory-Structure)
-  * [Code Comments](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/Code-Comments)
-  * [Code Conventions - Basic](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/Code-Conventions-Basic)
-  * [Code Conventions - Advanced](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/Code-Conventions-Advanced)
-  * [Import Statements](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/import-statements)
-  * Error Checking & Exception Handling
-* Language-Specific Guidelines
-  * [Python](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki/Python)
+
