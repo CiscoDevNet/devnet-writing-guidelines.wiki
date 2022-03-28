@@ -1,3 +1,5 @@
+The PubHub User Guide contains the [Interactive Learning Lab documentation](https://pubhub.cisco.com/preview/579/new/#!about-interactive-learning-labs/working-on-interactive-learning-labs).
+
 # Table Of Contents
 
 * [Home](https://github.com/CiscoDevNet/devnet-writing-guidelines/wiki)
